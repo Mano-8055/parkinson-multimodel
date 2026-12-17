@@ -1,0 +1,39 @@
+# NeuroDetect AI — Python dependencies
+# Install with: pip install -r requirements.txt
+#
+# These versions match the working system Python 3.14 environment.
+# The two packages flagged as "not installed" at runtime (plotly, reportlab)
+# are listed here so any fresh-environment setup includes them automatically.
+
+# ── Web framework ──────────────────────────────────────────────────────────
+streamlit==1.63.0
+
+# ── Data / numerics ────────────────────────────────────────────────────────
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.18.0
+scikit-learn==1.9.0
+
+# ── Image processing ───────────────────────────────────────────────────────
+pillow==12.2.0
+
+# ── Interactive charts (Gait Signal Explorer) ──────────────────────────────
+plotly==5.24.1
+
+# ── PDF report generation ──────────────────────────────────────────────────
+reportlab==5.0.1
+
+# ── Deep learning (optional — app degrades gracefully if absent) ───────────
+# tensorflow and h5py are required for model inference.
+# Install separately if your platform supports it:
+#   pip install tensorflow h5py
+# tensorflow
+# h5py
+
+# ── Streamlit runtime dependencies (installed automatically via streamlit) ──
+altair==6.2.2
+pyarrow==25.0.1
+protobuf==7.36.1
+requests==2.34.2
+click==8.5.0
+packaging==26.2

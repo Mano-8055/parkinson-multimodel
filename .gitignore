@@ -1,0 +1,27 @@
+# Ignore dataset data (large files, not needed for runtime)
+DATASET/
+
+# Ignore Python virtual environment
+.venv/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore model files (optional - uncomment if you don't want to commit models)
+# CODE/FRONTEND/*.keras
+# CODE/FRONTEND/*.pkl
+
+# Ignore Jupyter notebooks in BACKEND
+CODE/BACKEND/*.ipynb
